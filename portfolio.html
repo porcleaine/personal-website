@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio ♡ Porcelain</title>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Mochiy+Pop+One&display=swap" rel="stylesheet">
+<!-- External stylesheet shared by every page -->
+<link rel="stylesheet" href="css/style.css">
+<script src="js/scripts.js" defer></script>
+</head>
+<body>
+<!-- Floating pastel blobs: decorative background animation -->
+<div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<!-- Site header: branding, live-stream chips and main navigation -->
+<header class="top">
+  <div class="overlay">
+    <span class="chip live">● LIVE</span>
+    <span class="chip" id="viewers">👁 1,204 watching</span>
+    <span class="chip" id="fol">♡ 9,998 followers</span>
+  </div>
+  <div class="logo">
+    <h1>Porcelain</h1>
+    <p>Porcelain dollie ♡ artist ♡ online 25/7</p>
+  </div>
+  <!-- Main navigation: links to each separate page -->
+  <nav aria-label="Main navigation">
+    <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="portfolio.html" aria-current="page">Portfolio</a></li><li><a href="contact.html">Contact</a></li></ul>
+  </nav>
+</header>
+
+<main>
+  <!-- Portfolio: project videos and a moodboard (local + online images) -->
+  <section id="portfolio">
+    <h2 class="sec">portfolio</h2>
+    <div class="grid">
+      <article class="win card reveal">
+        <div class="th"><video controls preload="metadata"><source src="videos/porcelain-in-memoriam-demo.mp4" type="video/mp4">Your browser does not support the video tag.</video></div>
+        <div class="body"><h3>project 1</h3><p>my started game development of Porcelain in Memoriam. Currently a W.I.P.</p></div>
+      </article>
+      <article class="win card reveal">
+        <div class="th"><video controls preload="metadata"><source src="videos/website-assignment-demo.mp4" type="video/mp4">Your browser does not support the video tag.</video></div>
+        <div class="body"><h3>project 2</h3><p>my website assignment!</p></div>
+      </article>
+      <figure class="win card reveal">
+        <!-- Local image -->
+        <div class="th"><img src="images/smolder.jpg" width="736" height="903" loading="lazy" alt="smolder face"></div>
+        <figcaption class="body"><h3>character art</h3><p>Recent game character art 4 shoguns reign</p></figcaption>
+      </figure>
+      <figure class="win card reveal">
+        <!-- Online image -->
+        <div class="th"><img src="https://picsum.photos/seed/porcelain/600/400" width="600" height="400" loading="lazy" alt="Random scenic placeholder photo used as an online image example"></div>
+        <figcaption class="body"><h3>daydreaming</h3><p>Photo via <a href="https://picsum.photos">Lorem Picsum</a> (Unsplash licence).</p></figcaption>
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer>Porcelain's Doll ♡ made by the I believe in unicorns factory</footer>
+
+</body>
+</html>
